@@ -9,5 +9,5 @@
   <br>
 <hr>
   <h1><b> Character skins</h1></b>
-  <a href="https://helioconde.github.io/Game_Linked_to_Twitch-Chat/subImg/chars.png" target="_blank"><img src="https://helioconde.github.io/Game_Linked_to_Twitch-Chat/subImg/chars.png" width="100%" /></a>
+  <a href="https://helioconde.github.io/Game_Linked_to_Twitch-Chat/subImg/chars.png" target="_blank"><img src="https://helioconde.github.io/Game_Linked_to_Twitch-Chat/subImg/chars.png" width="60%" /></a>
 </center>
