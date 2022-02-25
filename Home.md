@@ -1,4 +1,4 @@
-<p style="text-aling:center;"><h1>Welcome to the Game Linked to Twitch Chat wiki!</h1></p>
+<h1 style="text-align: center;">Welcome to the Game Linked to Twitch Chat wiki!</h1>
   <br>
   <br>
   <a href="https://helioconde.github.io/Game_Linked_to_Twitch-Chat/subImg/gaming.png" target="_blank"><img src="https://helioconde.github.io/Game_Linked_to_Twitch-Chat/subImg/gaming.png" width="60%" /></a>
